@@ -1,0 +1,17 @@
+{
+  "name": "pw-relatedproducts",
+  "version": "1.0.0",
+  "description": "Playwright E2E tests for Related Products for WooCommerce plugin",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:chromium": "npx playwright test --project=chromium",
+    "test:headed": "npx playwright test --headed",
+    "report": "npx playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0",
+    "@types/node": "^20.0.0",
+    "dotenv": "^16.0.0",
+    "typescript": "^5.0.0"
+  }
+}

@@ -1,0 +1,5 @@
+.env
+auth/admin.json
+playwright-report/
+test-results/
+node_modules/
